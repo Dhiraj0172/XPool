@@ -1,6 +1,6 @@
 {
     "service":  "xpool-storage-gateway",
-    "tunnel_url":  "https://uses-ent-science-availability.trycloudflare.com",
-    "updated_at":  "2026-12-15T11:22:18Z",
+    "tunnel_url":  "https://api.trycloudflare.com",
+    "updated_at":  "2026-12-15T11:40:59Z",
     "status":  "online"
 }
